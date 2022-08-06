@@ -26,5 +26,3 @@ Here are some of the expressions built-in-math-eval supports:
   - `&`
 - the ternary operator:
   - `condition ? expression1 : expression2`
-
-*If you find any missing information on this page, please suggest a change.*
