@@ -1,4 +1,4 @@
-Here you can see some of the function syntax that is supported by this plugin. It is powered by [obsidian-functionplot](https://github.com/mauriciopoppe/function-plot), which in turn uses [builtin-math-eval](https://github.com/mauriciopoppe/built-in-math-eval).
+Here you can see some of the function syntax that is supported by this plugin. It is powered by [function-plot](https://github.com/mauriciopoppe/function-plot), which in turn uses [builtin-math-eval](https://github.com/mauriciopoppe/built-in-math-eval).
 
 Here are some of the expressions built-in-math-eval supports:
 
