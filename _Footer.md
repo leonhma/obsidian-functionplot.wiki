@@ -1,1 +1,1 @@
-*If you find any errors or missing information, please request a change. This wiki can be changed by anyone, so no guarantees about the correctness of entries can be made.*
+*If you find any errors or missing information, please request a change. This wiki can be edited by anyone, so no guarantees about the correctness of entries can be made.*
