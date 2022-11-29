@@ -9,7 +9,7 @@ Here are some of the expressions built-in-math-eval supports:
   - `div` and `/`
   - `pow` and `^`
   - `mod` and `%`
-- all the functions and constants supported my [`Math`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+- all the functions and constants supported by [`Math`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
 - logic
   - `<`
   - `<=`
